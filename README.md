@@ -476,7 +476,7 @@ The project is part of the KSAI AI innovation and development vision.
 
 Resource| Link
 🌐 Live Website| https://ksai-voice-kirana-assistant.ai.studio/
-💻 GitHub Repository| Add your repository URL
+💻 GitHub Repository|https://github.com/ksai54299-stack/Ksai-kerana-Ai-Assistant-
 🏢 Organization| KSAI
 👨‍💻 Founder| Sai Krish (KSAI)
 
