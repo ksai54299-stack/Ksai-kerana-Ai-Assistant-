@@ -3,7 +3,7 @@
 AI-Powered Voice Assistant for Smart Kirana Store Management
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KSAI-Voice%20Kirana-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/KSAI-Voice-Ai%20Kirana-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Artificial-Intelligence-purple?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Platform-Web%20Application-green?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Under%20Development-yellow?style=for-the-badge" />
@@ -476,7 +476,7 @@ The project is part of the KSAI AI innovation and development vision.
 
 Resource| Link
 🌐 Live Website| https://ksai-voice-kirana-assistant.ai.studio/
-💻 GitHub Repository|https://github.com/ksai54299-stack/Ksai-kerana-Ai-Assistant-
+💻 GitHub source link : https://github.com/ksai54299-stack/Ksai-kerana-Ai-Assistant-
 🏢 Organization| KSAI
 👨‍💻 Founder| Sai Krish (KSAI)
 
@@ -510,9 +510,9 @@ A suitable open-source license will be selected before accepting external contri
 ---
 
 <p align="center">
-  <b>Built with ❤️ by KSAI</b>
+  <b>Built with ❤️ by Sai Krish Or KSAI</b>
   <br/>
-  <b>Founder of KSAI Polytechnic AI Hub: Sai Krish (KSAI)</b>
+  <b>Founder of KSai </b>
   <br/>
   <i>Empowering Ideas Through Technology.</i>
   <br/><br/>
