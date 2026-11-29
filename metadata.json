@@ -1,0 +1,6 @@
+{
+  "name": "KSAI Voice Kirana Shop AI Assistant",
+  "description": "Speak Naturally. Manage Smartly. Grow Your Business. Multilingual voice-first business intelligence and kirana shop management platform founded by Sai Krish (KSAI).",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

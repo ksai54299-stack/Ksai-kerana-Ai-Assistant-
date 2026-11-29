@@ -1,0 +1,36 @@
+# Single unified full-stack service (Express API + built React SPA).
+# Connects at runtime to your existing external PostgreSQL / Cloud SQL database,
+# Firebase Authentication, and Google Gemini API without creating a local empty DB.
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ksai-kirana-assistant
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: ${PORT:-3000}
+      APP_URL: ${APP_URL:-http://localhost:3000}
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      SESSION_SECRET: ${SESSION_SECRET}
+      SQL_HOST: ${SQL_HOST:-}
+      SQL_PORT: ${SQL_PORT:-5432}
+      SQL_USER: ${SQL_USER:-}
+      SQL_PASSWORD: ${SQL_PASSWORD:-}
+      SQL_DB_NAME: ${SQL_DB_NAME:-}
+      SQL_SSL: ${SQL_SSL:-false}
+      DATABASE_URL: ${DATABASE_URL:-}
+      FOUNDER_ADMIN_EMAIL: ${FOUNDER_ADMIN_EMAIL:-}
+      FOUNDER_ADMIN_PASSCODE: ${FOUNDER_ADMIN_PASSCODE:-}
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- \"http://127.0.0.1:$${PORT:-3000}/api/health\" || exit 1"]
+      interval: 30s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
