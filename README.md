@@ -6,7 +6,7 @@ Founder: **Sai Krish (KSAI)**
 KSAI Voice Kirana Shop AI Assistant is a full-stack, voice-first business management platform designed for Indian kirana storekeepers. It unifies multilingual voice commands (English, Telugu, Hindi, Kannada, Tamil, Malayalam), POS billing & GST invoicing, inventory and supplier purchase tracking, customer *udhaar* credit ledgers, expense tracking, historical document AI import, Shop Analysis BI, and a Founder Admin oversight console.
 
 ---
-
+https://ksai-voice-kirana-assistant.ai.studio/
 ## Technology Stack
 
 - **Frontend:** React 19, TypeScript, Vite 8, Tailwind CSS 4, Lucide Icons, Recharts, Motion, Three.js, jsPDF (`jspdf-autotable`), Firebase Web SDK (Google Sign-In)
