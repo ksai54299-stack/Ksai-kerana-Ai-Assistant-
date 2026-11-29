@@ -3,7 +3,7 @@
 AI-Powered Voice Assistant for Smart Kirana Store Management
 
 <p align="center">
-  <img src="https://img.shields.io/badge/KSAI-Voice-Ai%20Kirana-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/KSAI-Voice%20Kirana-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Artificial-Intelligence-purple?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Platform-Web%20Application-green?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Under%20Development-yellow?style=for-the-badge" />
